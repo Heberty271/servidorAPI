@@ -1,0 +1,17 @@
+[
+  {
+    "usuario": "admin",
+    "senha": "123",
+    "avatar": "https://api.dicebear.com/7.x/adventurer/svg"
+  },
+  {
+    "usuario": "guerreiro",
+    "senha": "abc",
+    "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=1"
+  },
+  {
+    "usuario": "mago",
+    "senha": "456",
+    "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=56"
+  }
+]
